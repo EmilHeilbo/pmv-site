@@ -11,6 +11,7 @@
 
 <svelte:head>
 	<link rel="icon" href={favicon} />
+	<title>Heilbo Teknik & Print</title>
 </svelte:head>
 
 {@render children()}

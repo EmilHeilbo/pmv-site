@@ -1,0 +1,1 @@
+import{I as e,g as t,m as n}from"../chunks/DwF2rm58.js";var r=t(`<h1>Heilbo Teknik & Print</h1> <p>Siden er under udvikling, og forventes oppe i det nye år :)</p>`,1);function i(t){var i=r();e(2),n(t,i)}export{i as component};
