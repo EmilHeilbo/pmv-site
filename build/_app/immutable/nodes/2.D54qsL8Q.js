@@ -1,0 +1,1 @@
+import{P as e,g as t,m as n}from"../chunks/CIWY1olR.js";var r=t(`<h1>Heilbo Teknik & Print</h1> <p>Siden er under udvikling, og forventes oppe i det nye år :)</p>`,1);function i(t){var i=r();e(2),n(t,i)}export{i as component};
