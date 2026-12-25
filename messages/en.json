@@ -1,4 +1,17 @@
 {
 	"$schema": "https://inlang.com/schema/inlang-message-format",
-	"hello_world": "Hello, {name} from en!"
+	"title": "Heilbo Technology & Printing",
+	"locale": {
+		"dk": "🇩🇰 Danish",
+		"en": "🏴󠁧󠁢󠁥󠁮󠁧󠁿 English"
+	},
+	"main_menu": {
+		"home": "Home",
+		"about": "About",
+		"prices": "Price List",
+		"lang": "Language"
+	},
+	"home": {
+		"disclaimer": "The site is under development, and is expected to be up in the new year :)"
+	}
 }

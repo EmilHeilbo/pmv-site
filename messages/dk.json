@@ -1,4 +1,17 @@
 {
 	"$schema": "https://inlang.com/schema/inlang-message-format",
-	"hello_world": "Hello, {name} from dk!"
+	"title": "Heilbo Teknik & Print",
+	"locale": {
+		"dk": "🇩🇰 Dansk",
+		"en": "🏴󠁧󠁢󠁥󠁮󠁧󠁿 Engelsk"
+	},
+	"main_menu": {
+		"home": "Hjem",
+		"about": "Om Os",
+		"prices": "Priser",
+		"lang": "Sprog"
+	},
+	"home": {
+		"disclaimer": "Siden er under udvikling, og forventes oppe i det nye år :)"
+	}
 }

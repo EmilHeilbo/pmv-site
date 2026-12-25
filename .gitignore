@@ -7,8 +7,7 @@ node_modules
 .wrangler
 .cloudflare
 /.svelte-kit
-# Don't ignore static site
-#/build
+/build
 
 # OS
 .DS_Store
