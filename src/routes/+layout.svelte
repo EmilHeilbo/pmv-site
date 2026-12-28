@@ -37,9 +37,46 @@
 
 <svelte:head>
 	<link rel="icon" href={favicon} />
-	<link rel="preload" as="style" href="/style.css" />
-	<link rel="stylesheet" href="/style.css" />
+	<link rel="stylesheet" href="https://matcha.mizu.sh/matcha.css" />
 	<title>{title}</title>
+	<style>
+		:root {
+			--accent: #395e38 !important;
+		}
+		body {
+			min-height: 100vh;
+			min-height: 100dvh;
+		}
+		.wrapper {
+			height: 100%;
+		}
+		.wrapper > header {
+			padding-top: 1em;
+		}
+		.wrapper > footer {
+			padding-bottom: 1em;
+			position: sticky;
+			top: 100vh;
+		}
+		.inline {
+			display: flex;
+		}
+		.inline > * {
+			display: inline;
+			padding-top: 50%;
+			align-items: center;
+		}
+		.inline > :first-child {
+			margin-left: 0;
+		}
+		.inline > * {
+			text-align: left;
+		}
+		.inline > :last-child {
+			margin-right: 0;
+			text-align: right !important;
+		}
+	</style>
 </svelte:head>
 
 <header>
